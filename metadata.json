@@ -1,0 +1,5 @@
+{
+  "name": "SecureLink Converter",
+  "description": "A secure URL encryption and QR code generation tool using DES CBC mode.",
+  "requestFramePermissions": []
+}
